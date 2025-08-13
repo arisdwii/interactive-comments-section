@@ -1,6 +1,6 @@
 # Frontend Mentor - Interactive comments section
 
-![Design preview for the Interactive comments section coding challenge](preview.jpg)
+![Design preview for the Interactive comments section coding challenge](images/preview.jpg)
 
 ## Welcome! 👋
 
